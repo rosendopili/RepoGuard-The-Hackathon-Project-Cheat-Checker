@@ -1,0 +1,5 @@
+{
+  "name": "RepoGuard - Plagiarism Detector",
+  "description": "A tool to batch analyze GitHub repositories from a CSV file for signs of plagiarism using Gemini AI.",
+  "requestFramePermissions": []
+}
